@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ### Audio Material Handling
 
-Audio files are served directly from `public/` but require route handling in `/api/audio-materials/[id]/route.ts` to stream content properly. Check existing implementation before modifying.
+Audio files are static files in `public/`. `/api/audio-materials/[id]` finds the file in the manifest and redirects to its URL; it does not stream.
 
 ## Common Gotchas
 
